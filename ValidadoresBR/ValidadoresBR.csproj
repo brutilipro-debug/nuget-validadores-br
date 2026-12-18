@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <PackageId>ValidadoresBR</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Williamson</Authors>
+    <Title>ValidadoresBR</Title>
+    <Description>Validadores brasileiros em C# sem dependências: CPF, CNPJ (inclusive o novo CNPJ alfanumérico) e formato de CEP. Para dados fictícios de testes e desenvolvimento — confere dígitos verificadores e formato, nunca a existência real do documento.</Description>
+    <PackageProjectUrl>https://utiliprobr.com</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/brutilipro-debug/nuget-validadores-br</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>cpf;cnpj;cnpj-alfanumerico;cep;validador;brasil;testes</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
